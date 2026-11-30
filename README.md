@@ -1,6 +1,6 @@
 # 📅 Schema Vecka 5: HTML/CSS
 
-Uppgiften är att göra en sida enligt nedanstående bilder, text och kod-stycken.
+Uppgiften är att göra en sida, som vi kallar  Evently, enligt nedanstående. Utgå från bilder, text och kod-stycken som finns i repot.
 
 ## Inlämning
 * Code review är efter lunch fredagen den 4/12.
@@ -37,24 +37,6 @@ Följande är extra och sådant ni inte måste ha med om ni inte hinner/vill/kan
 * Alla ikoner ligger som svg högst upp i html-filen. Om ni vill ändra färger med CSS på SVG måste de vara inkopierade inline. Se här för hur man kan ändra färger med CSS: https://nucleoapp.com/blog/post/change-svg-color-css
 * Om ni vill kan ni använda material icons eller dylikt istället för svg (https://fonts.google.com/icons).
 * Länkarna ska vara semantiska men behöver inte gå någonstans (använd href="#").
-
-## Code Review (fredag 4/12)
-### Tider
-* 13.05 Kort gemensamt uppstartsmöte
-* 13.15 Möte i grupperna
-* 14.30 Återsamling i helklass
-
-### I grupp
-Visa och berätta lite om:
-* En del av din kod där du fått till en responsiv lösning du är nöjd med.
-* Hur har du strukturerat din html/css för att få tydlighet, läsbarhet och återanvändbar kod.
-* Hur har du tänkt på tillgänglighet?
-* Någon del du är extra nöjd med hur du fått till.
-
-### I helklass
-Berätta i korthet:
-* Vad er grupp tyckte var svårast att få till bra?
-* Något ni lärde er av den här övningen.
   
 ## Design
 Bilderna för designen ligger under Design-mappen och innehåller bilder för de olika vyerna.
@@ -97,5 +79,22 @@ _(Inget block planerat)_
 ---
 
 ## 📅 Fredag: Inlämning och redovisning
+
+## Tider
+* 13.05 Kort gemensamt uppstartsmöte
+* 13.15 Möte i grupperna
+* 14.30 Återsamling i helklass
+
+## I grupp
+Visa och berätta lite om:
+* En del av din kod där du fått till en responsiv lösning du är nöjd med.
+* Hur har du strukturerat din html/css för att få tydlighet, läsbarhet och återanvändbar kod.
+* Hur har du tänkt på tillgänglighet?
+* Någon del du är extra nöjd med hur du fått till.
+
+## I helklass
+Berätta i korthet:
+* Vad er grupp tyckte var svårast att få till bra?
+* Något ni lärde er av den här övningen.
 
 ---
