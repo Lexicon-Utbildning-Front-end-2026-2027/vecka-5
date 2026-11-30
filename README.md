@@ -3,8 +3,8 @@
 Uppgiften är att göra en sida enligt nedanstående bilder, text och kod-stycken.
 
 ## Inlämning
-* Code review är efter lunch fredagen den 12/6.
-* Senaste tiden för inlämning är kl. 12.00 fredagen den 12/6. Det som kommer efter det bedömmer vi inte om det inte finns rimliga skäl.
+* Code review är efter lunch fredagen den 4/12.
+* Senaste tiden för inlämning är kl. 12.00 fredagen den 4/12. Det som kommer efter det bedömmer vi inte om det inte finns rimliga skäl.
 * Ni lämnar in genom att ni skriver in en länk till ert Github-repo i ett formulär ni kommer få. OBS: Glöm ej att göra repot publikt!
 * När ni lämnat in bedömmer vi koden i det skick den är vid deadline, commits efter detta kommer ignoreras.
 * Var beredd på att förklara er kod muntligt, så se till att ni förstår vad ni gör om ni rådfrågar andra/AI.
@@ -38,7 +38,7 @@ Följande är extra och sådant ni inte måste ha med om ni inte hinner/vill/kan
 * Om ni vill kan ni använda material icons eller dylikt istället för svg (https://fonts.google.com/icons).
 * Länkarna ska vara semantiska men behöver inte gå någonstans (använd href="#").
 
-## Code Review (fredag 12/6)
+## Code Review (fredag 4/12)
 ### Tider
 * 13.05 Kort gemensamt uppstartsmöte
 * 13.15 Möte i grupperna
