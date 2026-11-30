@@ -3,11 +3,11 @@
 Uppgiften är att göra en sida, som vi kallar  Evently, enligt nedanstående. Utgå från bilder, text och kod-stycken som finns i repot.
 
 ## Inlämning
-* Code review är efter lunch fredagen den 4/12.
 * Senaste tiden för inlämning är kl. 12.00 fredagen den 4/12. Det som kommer efter det bedömmer vi inte om det inte finns rimliga skäl.
 * Ni lämnar in genom att ni skriver in en länk till ert Github-repo i ett formulär ni kommer få. OBS: Glöm ej att göra repot publikt!
 * När ni lämnat in bedömmer vi koden i det skick den är vid deadline, commits efter detta kommer ignoreras.
 * Var beredd på att förklara er kod muntligt, så se till att ni förstår vad ni gör om ni rådfrågar andra/AI.
+* Kodsnack är efter lunch fredagen den 4/12.
   
 ## Krav
 * Ladda ner repot och använd som grund.
@@ -39,7 +39,10 @@ Följande är extra och sådant ni inte måste ha med om ni inte hinner/vill/kan
 * Länkarna ska vara semantiska men behöver inte gå någonstans (använd href="#").
   
 ## Design
-Bilderna för designen ligger under Design-mappen och innehåller bilder för de olika vyerna.
+Bilderna för designen ligger under Design-mappen och innehåller bilder för de olika vyerna.  
+
+<details>
+<summary>Klicka här för att visa bilderna med designen.</summary>
 
 ### Desktop
 <img src="design/evently_desktop.png" alt="Desktop" style="width:750px;"/>
@@ -52,47 +55,45 @@ Bilderna för designen ligger under Design-mappen och innehåller bilder för de
 
 <img src="design/evently_mobile.png" alt="Mobile" style="width:350px;"/>
 
----
-
-## 📅 Måndag: Intro
-
-Introduktion till veckans uppgift
+</details>
 
 ---
 
-## 📅 Tisdag
+## 📅 Måndag: Uppstart
 
-_(Inget block planerat)_
-
----
-
-## 📅 Onsdag
-
-_(Inget block planerat)_
+Introduktion till veckans uppgift och start av arbetet
 
 ---
 
-## 📅 Torsdag
+## 📅 Tisdag: Eget arbete
 
-_(Inget block planerat)_
+---
+
+## 📅 Onsdag: Eget arbete
+
+---
+
+## 📅 Torsdag: Eget arbete
+
+Sista dagen med kodning för Evently
 
 ---
 
 ## 📅 Fredag: Inlämning och redovisning
 
-## Tider
-* 13.05 Kort gemensamt uppstartsmöte
-* 13.15 Möte i grupperna
-* 14.30 Återsamling i helklass
+### Tider
+* 9.15 Kort gemensamt uppstartsmöte
+* Möte i grupperna
+* 11.00 Återsamling i helklass
 
-## I grupp
+### I grupp
 Visa och berätta lite om:
 * En del av din kod där du fått till en responsiv lösning du är nöjd med.
 * Hur har du strukturerat din html/css för att få tydlighet, läsbarhet och återanvändbar kod.
 * Hur har du tänkt på tillgänglighet?
 * Någon del du är extra nöjd med hur du fått till.
 
-## I helklass
+### I helklass
 Berätta i korthet:
 * Vad er grupp tyckte var svårast att få till bra?
 * Något ni lärde er av den här övningen.
