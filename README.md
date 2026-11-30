@@ -7,7 +7,6 @@ Uppgiften är att göra en sida, som vi kallar  Evently, enligt nedanstående. U
 * Ni lämnar in genom att ni skriver in en länk till ert Github-repo i ett formulär ni kommer få. OBS: Glöm ej att göra repot publikt!
 * När ni lämnat in bedömmer vi koden i det skick den är vid deadline, commits efter detta kommer ignoreras.
 * Var beredd på att förklara er kod muntligt, så se till att ni förstår vad ni gör om ni rådfrågar andra/AI.
-* Kodsnack är efter lunch fredagen den 4/12.
   
 ## Krav
 * Ladda ner repot och använd som grund.
